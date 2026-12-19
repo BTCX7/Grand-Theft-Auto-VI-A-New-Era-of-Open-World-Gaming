@@ -16,4 +16,4 @@ What makes GTA VI especially exciting is the possibility of experiencing a world
 
 The expectations are huge, but Rockstar has spent years building a reputation for creating unforgettable gaming experiences.
 
-**Vice City is waiting. The next chapter of Grand Theft Auto is comingsxdz23c
+**Vice City is waiting. The next chapter of Grand Theft Auto is comingsااا

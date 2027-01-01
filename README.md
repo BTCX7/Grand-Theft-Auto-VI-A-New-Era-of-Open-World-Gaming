@@ -14,6 +14,5 @@ Beyond the story, players are looking forward to improvements in graphics, anima
 
 What makes GTA VI especially exciting is the possibility of experiencing a world where every corner has something interesting to discover.
 
-The expectations are huge, but Rockstar has spent years building a reputation for creating unforgettable gaming experiences.
-
+The expectations are huge, but Rockstar has spent years building a reputation for creating unforgettable gaming experien88
 **Vice City is waiting. The next chapter of Gra88
